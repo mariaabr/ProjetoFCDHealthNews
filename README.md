@@ -1,9 +1,6 @@
 # ProjetoFCDHealthNews
 
 ## Evolution of the health theme in the portuguese news
-### Data Science Fundamentals
-
-**Maria Rafaela Abrunhosa 107658**
 
 ### Project context and motivation
 - Analyse how different discussions about health have evolved over time
@@ -27,10 +24,10 @@ Using graphs to show variations and check how interest evolved after these event
 
 ### Similar Work - not very similar
 
-**“Habitação” - 2nd prize of Arquivo.pt 2024 Award**
+**“Habitação” - 2nd prize of Arquivo.pt 2024 Award:**
 Allows the user to interactively explore the evolution of the average value of the Portuguese housing and rental market, contextualised with news published on the subject and housing policies.
 
-**Framing Obesity: The Evolution of News Discourse on a Public Health Issue Regina G. Lawrence**
+**Framing Obesity: The Evolution of News Discourse on a Public Health Issue Regina G. Lawrence:**
 The public debate on obesity will centre on the question of who or what is responsible for causing and curing this emerging epidemic.
 This article evaluates the framing of obesity in news coverage since 1985 to determine whether obesity is being reframed in certain terms. The data suggest that a vigorous framing contest is currently underway between arguments that emphasise personal responsibility for health and arguments that emphasise the social environment, including business and public policy.
 
@@ -57,3 +54,7 @@ API
 - https://github.com/arquivo/pwa-technologies/wiki/Memento--
 API
 - https://www.publico.pt/api/list/
+
+### Data Science Fundamentals
+
+**Maria Rafaela Abrunhosa 107658**
