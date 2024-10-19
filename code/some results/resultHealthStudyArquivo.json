@@ -1,0 +1,116 @@
+[
+    {
+        "yearsTrimestres":"2000_T1",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2000_T2",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2000_T3",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2000_T4",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2001_T1",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2001_T2",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2001_T3",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2001_T4",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2002_T1",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2002_T2",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2002_T3",
+        "sarampo":{
+            "estimatedNumResults":0,
+            "responseItems":[
+
+            ]
+        }
+    },
+    {
+        "yearsTrimestres":"2002_T4",
+        "sarampo":{
+            "estimatedNumResults":1,
+            "responseItems":[
+                {
+                    "title":"RTP",
+                    "tstamp":"20021122173703",
+                    "date":"2002-11-22",
+                    "hour":"17:37:03",
+                    "linkToArchive":"https:\/\/arquivo.pt\/wayback\/20021122173703\/http:\/\/www.rtp.pt\/index.php?article=24581&visual=5"
+                }
+            ]
+        }
+    }
+]
