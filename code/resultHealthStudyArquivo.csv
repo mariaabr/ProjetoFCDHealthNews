@@ -1,0 +1,28 @@
+yearTrimestre,term,responseItems,link,title,tstamp,date,hour
+2000_T1,vacina,[],,,,,
+2000_T2,vacina,[],,,,,
+2000_T3,vacina,[],,,,,
+2000_T4,vacina,[],,,,,
+2001_T1,vacina,[],,,,,
+2001_T2,vacina,[],,,,,
+2001_T3,vacina,[],,,,,
+2001_T4,vacina,[],,,,,
+2000_T1,obesidade,[],,,,,
+2000_T2,obesidade,[],,,,,
+2000_T3,obesidade,[],,,,,
+2000_T4,obesidade,[],,,,,
+2001_T1,['obesidade'],,https://arquivo.pt/noFrame/replay/20010303100943/http://www.rtp.pt/gen/doc/outros.htm,RTP: Outros Documentários,20010303100943,2001-03-03,10:09:43
+2001_T2,obesidade,[],,,,,
+2001_T3,obesidade,[],,,,,
+2001_T4,obesidade,[],,,,,
+2000_T1,diabetes,[],,,,,
+2000_T2,diabetes,[],,,,,
+2000_T3,diabetes,[],,,,,
+2000_T4,['diabetes'],,https://arquivo.pt/noFrame/replay/20001031151416/http://www.rtp.pt/desc/es/seculo.htm,RTP: O Século das Descobertas,20001031151416,2000-10-31,15:14:16
+2000_T4,['diabetes'],,https://arquivo.pt/noFrame/replay/20001118220500/http://www.rtp.pt/grelha/seculo.htm,RTP: O Século das Descobertas,20001118220500,2000-11-18,22:05:00
+2000_T4,['diabetes'],,https://arquivo.pt/noFrame/replay/20001214125200/http://www.publico.pt/publico/2000/01/03/sotexto/Ciencias/H01.html,POL | Ciências | Um século de medicina,20001214125200,2000-12-14,12:52:00
+2001_T1,['diabetes'],,https://arquivo.pt/noFrame/replay/20010109012700/http://www.publico.pt/publico/1999/09/28/sotexto/Internacional/I03.html,POL | Internacional | Duelo em Bow Street,20010109012700,2001-01-09,01:27:00
+2001_T1,['diabetes'],,https://arquivo.pt/noFrame/replay/20010121191900/http://www.publico.pt/dossiers/aborto/referendoaborto/aborto9806235.html,política,20010121191900,2001-01-21,19:19:00
+2001_T2,diabetes,[],,,,,
+2001_T3,['diabetes'],,https://arquivo.pt/noFrame/replay/20010726184738/http://www.publico.pt/tvonline/noticias.asp,Público TV,20010726184738,2001-07-26,18:47:38
+2001_T4,diabetes,[],,,,,
