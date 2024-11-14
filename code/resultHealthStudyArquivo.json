@@ -1,326 +1,157 @@
 [
     {
-        "yearTrimestre":"2000_T1",
-        "term":"vacina",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T2",
-        "term":"vacina",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T3",
-        "term":"vacina",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
+        "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20001020152942\/http:\/\/www.publico.pt\/dossiers\/expo98\/expo9809132.html",
+        "title":"expo",
+        "tstamp":"20001020152942",
         "yearTrimestre":"2000_T4",
-        "term":"vacina",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
+        "date":"2000-10-20",
+        "hour":"15:29:42",
+        "terms":[
+            "gordos"
+        ]
     },
     {
-        "yearTrimestre":"2001_T1",
-        "term":"vacina",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2001_T2",
-        "term":"vacina",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2001_T3",
-        "term":"vacina",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2001_T4",
-        "term":"vacina",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T1",
-        "term":"obesidade",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T2",
-        "term":"obesidade",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T3",
-        "term":"obesidade",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T4",
-        "term":"obesidade",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2001_T1",
-        "term":[
-            "obesidade"
-        ],
-        "responseItems":null,
-        "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010303100943\/http:\/\/www.rtp.pt\/gen\/doc\/outros.htm",
-        "title":"RTP: Outros Document\u00e1rios",
-        "tstamp":"20010303100943",
-        "date":"2001-03-03",
-        "hour":"10:09:43"
-    },
-    {
-        "yearTrimestre":"2001_T2",
-        "term":"obesidade",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2001_T3",
-        "term":"obesidade",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2001_T4",
-        "term":"obesidade",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T1",
-        "term":"diabetes",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T2",
-        "term":"diabetes",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T3",
-        "term":"diabetes",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2000_T4",
-        "term":[
-            "diabetes"
-        ],
-        "responseItems":null,
         "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20001031151416\/http:\/\/www.rtp.pt\/desc\/es\/seculo.htm",
         "title":"RTP: O S\u00e9culo das Descobertas",
         "tstamp":"20001031151416",
+        "yearTrimestre":"2000_T4",
         "date":"2000-10-31",
-        "hour":"15:14:16"
+        "hour":"15:14:16",
+        "terms":[
+            "diabetes"
+        ]
     },
     {
-        "yearTrimestre":"2000_T4",
-        "term":[
-            "diabetes"
-        ],
-        "responseItems":null,
         "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20001118220500\/http:\/\/www.rtp.pt\/grelha\/seculo.htm",
         "title":"RTP: O S\u00e9culo das Descobertas",
         "tstamp":"20001118220500",
+        "yearTrimestre":"2000_T4",
         "date":"2000-11-18",
-        "hour":"22:05:00"
+        "hour":"22:05:00",
+        "terms":[
+            "diabetes"
+        ]
     },
     {
-        "yearTrimestre":"2000_T4",
-        "term":[
-            "diabetes"
-        ],
-        "responseItems":null,
         "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20001214125200\/http:\/\/www.publico.pt\/publico\/2000\/01\/03\/sotexto\/Ciencias\/H01.html",
         "title":"POL | Ci\u00eancias | Um s\u00e9culo de medicina",
         "tstamp":"20001214125200",
+        "yearTrimestre":"2000_T4",
         "date":"2000-12-14",
-        "hour":"12:52:00"
+        "hour":"12:52:00",
+        "terms":[
+            "diabetes"
+        ]
     },
     {
-        "yearTrimestre":"2001_T1",
-        "term":[
-            "diabetes"
-        ],
-        "responseItems":null,
         "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010109012700\/http:\/\/www.publico.pt\/publico\/1999\/09\/28\/sotexto\/Internacional\/I03.html",
         "title":"POL | Internacional | Duelo em Bow Street",
         "tstamp":"20010109012700",
+        "yearTrimestre":"2001_T1",
         "date":"2001-01-09",
-        "hour":"01:27:00"
+        "hour":"01:27:00",
+        "terms":[
+            "diabetes"
+        ]
     },
     {
-        "yearTrimestre":"2001_T1",
-        "term":[
-            "diabetes"
-        ],
-        "responseItems":null,
         "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010121191900\/http:\/\/www.publico.pt\/dossiers\/aborto\/referendoaborto\/aborto9806235.html",
         "title":"pol\u00edtica",
         "tstamp":"20010121191900",
+        "yearTrimestre":"2001_T1",
         "date":"2001-01-21",
-        "hour":"19:19:00"
-    },
-    {
-        "yearTrimestre":"2001_T2",
-        "term":"diabetes",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
-    },
-    {
-        "yearTrimestre":"2001_T3",
-        "term":[
+        "hour":"19:19:00",
+        "terms":[
             "diabetes"
-        ],
-        "responseItems":null,
+        ]
+    },
+    {
+        "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010122092200\/http:\/\/www.publico.pt\/ar95\/noticias\/P95091402ANALISE.html",
+        "title":"JORNAL PUBLICO: Um m\u00e9todo e os seus limites",
+        "tstamp":"20010122092200",
+        "yearTrimestre":"2001_T1",
+        "date":"2001-01-22",
+        "hour":"09:22:00",
+        "terms":[
+            "gordos"
+        ]
+    },
+    {
+        "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010124122400\/http:\/\/www.publico.pt\/2kmensagens\/mensagens9.html",
+        "title":"Mensagens para o ano 2000",
+        "tstamp":"20010124122400",
+        "yearTrimestre":"2001_T1",
+        "date":"2001-01-24",
+        "hour":"12:24:00",
+        "terms":[
+            "gordos"
+        ]
+    },
+    {
+        "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010303100943\/http:\/\/www.rtp.pt\/gen\/doc\/outros.htm",
+        "title":"RTP: Outros Document\u00e1rios",
+        "tstamp":"20010303100943",
+        "yearTrimestre":"2001_T1",
+        "date":"2001-03-03",
+        "hour":"10:09:43",
+        "terms":[
+            "obesidade",
+            "gordos"
+        ]
+    },
+    {
+        "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010308094929\/http:\/\/www.rtp.pt\/gen\/juv\/destar.htm",
+        "title":"RTP: Deixa-te Estar",
+        "tstamp":"20010308094929",
+        "yearTrimestre":"2001_T1",
+        "date":"2001-03-08",
+        "hour":"09:49:29",
+        "terms":[
+            "gordos"
+        ]
+    },
+    {
+        "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010418165238\/http:\/\/www.publico.pt\/nos\/provedor\/textos-wemans\/prov970323.html",
+        "title":"",
+        "tstamp":"20010418165238",
+        "yearTrimestre":"2001_T2",
+        "date":"2001-04-18",
+        "hour":"16:52:38",
+        "terms":[
+            "gordos"
+        ]
+    },
+    {
+        "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010712085927\/http:\/\/www.publico.pt\/nos\/provedor\/textos-wemans\/prov970323.html",
+        "title":"",
+        "tstamp":"20010712085927",
+        "yearTrimestre":"2001_T3",
+        "date":"2001-07-12",
+        "hour":"08:59:27",
+        "terms":[
+            "gordos"
+        ]
+    },
+    {
         "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20010726184738\/http:\/\/www.publico.pt\/tvonline\/noticias.asp",
         "title":"P\u00fablico TV",
         "tstamp":"20010726184738",
+        "yearTrimestre":"2001_T3",
         "date":"2001-07-26",
-        "hour":"18:47:38"
+        "hour":"18:47:38",
+        "terms":[
+            "diabetes"
+        ]
     },
     {
+        "link":"https:\/\/arquivo.pt\/noFrame\/replay\/20011110225449\/http:\/\/www.publico.pt\/nos\/provedor\/textos-wemans\/prov970323.html",
+        "title":"",
+        "tstamp":"20011110225449",
         "yearTrimestre":"2001_T4",
-        "term":"diabetes",
-        "responseItems":[
-
-        ],
-        "link":null,
-        "title":null,
-        "tstamp":null,
-        "date":null,
-        "hour":null
+        "date":"2001-11-10",
+        "hour":"22:54:49",
+        "terms":[
+            "gordos"
+        ]
     }
 ]
