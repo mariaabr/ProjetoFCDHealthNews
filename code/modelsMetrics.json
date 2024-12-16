@@ -1,0 +1,386 @@
+{
+    "TF-IDF": {
+        "classification_report": {
+            "vacina": {
+                "precision": 0.8717948717948718,
+                "recall": 0.7157894736842105,
+                "f1-score": 0.7861271676300579,
+                "support": 190.0
+            },
+            "obesidade": {
+                "precision": 0.9444444444444444,
+                "recall": 0.2833333333333333,
+                "f1-score": 0.4358974358974359,
+                "support": 60.0
+            },
+            "diabetes": {
+                "precision": 1.0,
+                "recall": 0.2127659574468085,
+                "f1-score": 0.3508771929824561,
+                "support": 47.0
+            },
+            "colestrol": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 9.0
+            },
+            "depress\u00e3o": {
+                "precision": 1.0,
+                "recall": 0.1935483870967742,
+                "f1-score": 0.32432432432432434,
+                "support": 62.0
+            },
+            "ansiedade": {
+                "precision": 0.8571428571428571,
+                "recall": 0.11764705882352941,
+                "f1-score": 0.20689655172413793,
+                "support": 51.0
+            },
+            "covid": {
+                "precision": 0.9239130434782609,
+                "recall": 0.5985915492957746,
+                "f1-score": 0.7264957264957265,
+                "support": 142.0
+            },
+            "gripe": {
+                "precision": 1.0,
+                "recall": 0.3787878787878788,
+                "f1-score": 0.5494505494505495,
+                "support": 66.0
+            },
+            "H5N1": {
+                "precision": 1.0,
+                "recall": 0.35714285714285715,
+                "f1-score": 0.5263157894736842,
+                "support": 14.0
+            },
+            "HPV": {
+                "precision": 1.0,
+                "recall": 0.1590909090909091,
+                "f1-score": 0.27450980392156865,
+                "support": 44.0
+            },
+            "sida": {
+                "precision": 0.9761904761904762,
+                "recall": 0.35344827586206895,
+                "f1-score": 0.5189873417721519,
+                "support": 116.0
+            },
+            "varicela": {
+                "precision": 0.9545454545454546,
+                "recall": 0.4158415841584158,
+                "f1-score": 0.5793103448275863,
+                "support": 101.0
+            },
+            "sarampo": {
+                "precision": 1.0,
+                "recall": 0.4166666666666667,
+                "f1-score": 0.5882352941176471,
+                "support": 36.0
+            },
+            "doen\u00e7asCardiovasculares": {
+                "precision": 1.0,
+                "recall": 0.18181818181818182,
+                "f1-score": 0.3076923076923077,
+                "support": 44.0
+            },
+            "AVC": {
+                "precision": 1.0,
+                "recall": 0.0851063829787234,
+                "f1-score": 0.1568627450980392,
+                "support": 47.0
+            },
+            "cancro": {
+                "precision": 0.9777777777777777,
+                "recall": 0.4489795918367347,
+                "f1-score": 0.6153846153846154,
+                "support": 98.0
+            },
+            "micro avg": {
+                "precision": 0.9326530612244898,
+                "recall": 0.40550133096716945,
+                "f1-score": 0.5652442795299938,
+                "support": 1127.0
+            },
+            "macro avg": {
+                "precision": 0.9066130578358839,
+                "recall": 0.30740988050142914,
+                "f1-score": 0.43421044942451803,
+                "support": 1127.0
+            },
+            "weighted avg": {
+                "precision": 0.9429343731724041,
+                "recall": 0.40550133096716945,
+                "f1-score": 0.5347383319416456,
+                "support": 1127.0
+            },
+            "samples avg": {
+                "precision": 0.44611344537815123,
+                "recall": 0.29886621315192746,
+                "f1-score": 0.33845229851161635,
+                "support": 1127.0
+            }
+        },
+        "hamming_loss": 0.09230567226890757,
+        "f1_score_micro": 0.5652442795299938,
+        "f1_score_macro": 0.43421044942451803,
+        "subset_accuracy": 0.9369747899159664
+    },
+    "Word2Vec": {
+        "classification_report": {
+            "vacina": {
+                "precision": 0.8095238095238095,
+                "recall": 0.7157894736842105,
+                "f1-score": 0.7597765363128491,
+                "support": 190.0
+            },
+            "obesidade": {
+                "precision": 0.7368421052631579,
+                "recall": 0.23333333333333334,
+                "f1-score": 0.35443037974683544,
+                "support": 60.0
+            },
+            "diabetes": {
+                "precision": 0.5714285714285714,
+                "recall": 0.0851063829787234,
+                "f1-score": 0.14814814814814814,
+                "support": 47.0
+            },
+            "colestrol": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 9.0
+            },
+            "depress\u00e3o": {
+                "precision": 1.0,
+                "recall": 0.04838709677419355,
+                "f1-score": 0.09230769230769231,
+                "support": 62.0
+            },
+            "ansiedade": {
+                "precision": 0.6,
+                "recall": 0.058823529411764705,
+                "f1-score": 0.10714285714285714,
+                "support": 51.0
+            },
+            "covid": {
+                "precision": 0.7614678899082569,
+                "recall": 0.5845070422535211,
+                "f1-score": 0.6613545816733067,
+                "support": 142.0
+            },
+            "gripe": {
+                "precision": 0.7407407407407407,
+                "recall": 0.30303030303030304,
+                "f1-score": 0.43010752688172044,
+                "support": 66.0
+            },
+            "H5N1": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 14.0
+            },
+            "HPV": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 44.0
+            },
+            "sida": {
+                "precision": 0.5526315789473685,
+                "recall": 0.1810344827586207,
+                "f1-score": 0.2727272727272727,
+                "support": 116.0
+            },
+            "varicela": {
+                "precision": 0.59375,
+                "recall": 0.18811881188118812,
+                "f1-score": 0.2857142857142857,
+                "support": 101.0
+            },
+            "sarampo": {
+                "precision": 0.36363636363636365,
+                "recall": 0.1111111111111111,
+                "f1-score": 0.1702127659574468,
+                "support": 36.0
+            },
+            "doen\u00e7asCardiovasculares": {
+                "precision": 0.8,
+                "recall": 0.18181818181818182,
+                "f1-score": 0.2962962962962963,
+                "support": 44.0
+            },
+            "AVC": {
+                "precision": 1.0,
+                "recall": 0.02127659574468085,
+                "f1-score": 0.041666666666666664,
+                "support": 47.0
+            },
+            "cancro": {
+                "precision": 0.8809523809523809,
+                "recall": 0.37755102040816324,
+                "f1-score": 0.5285714285714286,
+                "support": 98.0
+            },
+            "micro avg": {
+                "precision": 0.7447257383966245,
+                "recall": 0.3132209405501331,
+                "f1-score": 0.44097439100562147,
+                "support": 1127.0
+            },
+            "macro avg": {
+                "precision": 0.5881858400250406,
+                "recall": 0.19311796032424972,
+                "f1-score": 0.2592785273841754,
+                "support": 1127.0
+            },
+            "weighted avg": {
+                "precision": 0.6922739820944585,
+                "recall": 0.3132209405501331,
+                "f1-score": 0.38996421836266654,
+                "support": 1127.0
+            },
+            "samples avg": {
+                "precision": 0.3329606842737095,
+                "recall": 0.22405128718153927,
+                "f1-score": 0.246434033986555,
+                "support": 1127.0
+            }
+        },
+        "hamming_loss": 0.11751575630252101,
+        "f1_score_micro": 0.44097439100562147,
+        "f1_score_macro": 0.2592785273841754,
+        "subset_accuracy": 0.8109243697478992
+    },
+    "Top2Vec": {
+        "classification_report": {
+            "vacina": {
+                "precision": 0.7846153846153846,
+                "recall": 0.5368421052631579,
+                "f1-score": 0.6375,
+                "support": 190.0
+            },
+            "obesidade": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 60.0
+            },
+            "diabetes": {
+                "precision": 1.0,
+                "recall": 0.02127659574468085,
+                "f1-score": 0.041666666666666664,
+                "support": 47.0
+            },
+            "colestrol": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 9.0
+            },
+            "depress\u00e3o": {
+                "precision": 1.0,
+                "recall": 0.016129032258064516,
+                "f1-score": 0.031746031746031744,
+                "support": 62.0
+            },
+            "ansiedade": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 51.0
+            },
+            "covid": {
+                "precision": 0.810126582278481,
+                "recall": 0.4507042253521127,
+                "f1-score": 0.579185520361991,
+                "support": 142.0
+            },
+            "gripe": {
+                "precision": 1.0,
+                "recall": 0.06060606060606061,
+                "f1-score": 0.11428571428571428,
+                "support": 66.0
+            },
+            "H5N1": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 14.0
+            },
+            "HPV": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 44.0
+            },
+            "sida": {
+                "precision": 0.6666666666666666,
+                "recall": 0.06896551724137931,
+                "f1-score": 0.125,
+                "support": 116.0
+            },
+            "varicela": {
+                "precision": 0.8571428571428571,
+                "recall": 0.0594059405940594,
+                "f1-score": 0.1111111111111111,
+                "support": 101.0
+            },
+            "sarampo": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 36.0
+            },
+            "doen\u00e7asCardiovasculares": {
+                "precision": 1.0,
+                "recall": 0.09090909090909091,
+                "f1-score": 0.16666666666666666,
+                "support": 44.0
+            },
+            "AVC": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 47.0
+            },
+            "cancro": {
+                "precision": 0.9166666666666666,
+                "recall": 0.11224489795918367,
+                "f1-score": 0.2,
+                "support": 98.0
+            },
+            "micro avg": {
+                "precision": 0.804,
+                "recall": 0.17834960070984915,
+                "f1-score": 0.29193899782135074,
+                "support": 1127.0
+            },
+            "macro avg": {
+                "precision": 0.5022011348356286,
+                "recall": 0.08856771662048687,
+                "f1-score": 0.12544760692738635,
+                "support": 1127.0
+            },
+            "weighted avg": {
+                "precision": 0.6538180949410493,
+                "recall": 0.17834960070984915,
+                "f1-score": 0.23735079316007338,
+                "support": 1127.0
+            },
+            "samples avg": {
+                "precision": 0.2380952380952381,
+                "recall": 0.1296626984126984,
+                "f1-score": 0.15536419696083562,
+                "support": 1127.0
+            }
+        },
+        "hamming_loss": 0.12801995798319327,
+        "f1_score_micro": 0.29193899782135074,
+        "f1_score_macro": 0.12544760692738635,
+        "subset_accuracy": 0.9054621848739496
+    }
+}
